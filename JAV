@@ -1,0 +1,24 @@
+function calculate() {
+  let name = document.getElementById("name").value;
+  let eng = Number(document.getElementById("eng").value);
+  let kis = Number(document.getElementById("kis").value);
+  let maths = Number(document.getElementById("maths").value);
+  let sci = Number(document.getElementById("sci").value);
+  let sst = Number(document.getElementById("sst").value);
+
+  let total = eng + kis + maths + sci + sst;
+  let average = total / 5;
+
+  let grade = "";
+  if (average >= 80) grade = "A";
+  else if (average >= 60) grade = "B";
+  else if (average >= 40) grade = "C";
+  else if (average >= 30) grade = "D";
+  else grade = "Fail";
+
+  document.getElementById("result").innerHTML =
+    "Name: " + name + "<br>" +
+    "Total: " + total + " / 500<br>" +
+    "Average: " + average + "<br>" +
+    "Grade: " + grade;
+}
